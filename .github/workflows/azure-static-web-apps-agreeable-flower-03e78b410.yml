@@ -10,7 +10,7 @@ on:
       - main
 
 jobs:
- validate_html:
+  validate_html:
     if: github.event_name == 'push' || (github.event_name == 'pull_request' && github.event.action != 'closed')
     runs-on: ubuntu-latest
     name: Validate HTML
